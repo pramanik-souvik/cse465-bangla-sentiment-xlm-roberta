@@ -35,8 +35,8 @@ The saved run reaches 1.00 accuracy and 1.00 macro F1 on the 20,000-row test spl
 ## Getting started
 
 ```bash
-git clone https://github.com/pramanik-souvik/cse465.git
-cd cse465
+git clone https://github.com/pramanik-souvik/cse465-bangla-sentiment-xlm-roberta.git
+cd cse465-bangla-sentiment-xlm-roberta
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 jupyter notebook
